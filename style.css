@@ -1,0 +1,138 @@
+:root {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 1200px;
+    /* height: 700px; */
+    height: 100%;
+    overflow-y: hidden;
+    display: flex;
+    /* border: 1px solid black; */
+}
+
+.backdrop {
+    width: 40%;
+    height: 100%;
+    position: relative;
+    display: flex;
+
+    border: 1px solid black;
+}
+
+.backdrop img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.logo-container,
+footer {
+    position: absolute;
+}
+
+.logo-container {
+    width: 100%;
+    height: 100px;
+    top: calc(50% - 200px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: rgba(0, 0, 0, .4);
+    font-size: 4rem;
+    font-family: 'Times New Roman', Times, serif;
+}
+.logo-container img {
+    width: 100px;
+    /* height: 100%; */
+    object-fit: contain;
+    
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    bottom: 10px;
+    font-size: small;
+    color: rgba(255, 255, 255, .7);
+}
+
+footer a {
+    color: rgba(255, 255, 255, .7);
+}
+
+.form-container {
+    width: 70%;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center; */
+    /* align-items: center; */
+
+    padding: 100px 30px;
+}
+
+.form-container p {
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+form label {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 12px;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+}
+
+form input {
+    margin-right: 50px;
+    padding: 5px;
+    border: 1px solid #E5E7EB;
+    font-size: 16px;
+    border-radius: 5px;
+}
+
+form input:focus {
+    border: 1px solid blue;
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.5);
+    outline: none;
+}
+
+input:invalid {
+    border: 1px solid red
+}
+
+.group {
+    display: flex;
+    margin: 20px 0;
+}
+
+button {
+    width: 180px;
+    height: 40px;
+    border: none;
+    background-color: #596D48;
+    color: white;
+    border-radius: 8px;
+    /* padding: 5x; */
+}
+
+.button p {
+    font-weight: 100;
+    font-size: 12px;
+    margin: 30px 0;
+}
+
+.button a {
+    color: #596D48;
+    text-decoration: none;
+}

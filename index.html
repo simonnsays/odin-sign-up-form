@@ -11,39 +11,52 @@
             <img src="img/bg.jpg" alt="leaves background">
             <div class="logo-container">
                 <img src="/img/odin-lined.png" alt="odin logo">
+                ODIN
             </div>
             <footer>Photo by <a href="https://unsplash.com/@haliewestphoto">Halie West</a> from <a href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA">Unsplash</a></footer>
         </div>
 
         <div class="form-container">
             <p>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started</p>
-            <br>
+    
             <p>You <em>know</em> you want to.</p>
-            <br><br>
+            <br>
             <p>Let's do This!</p>
             <form action="/">
-                <div>
-                    <label for="fName">FIRST NAME</label>
-                    <input type="text" name="user_fName" id="fName">
-                    <label for="lName">LAST NAME</label>
-                    <input type="text" name="user_lName" id="lName">
+                <div class="group">
+                    <div>
+                        <label for="fName">FIRST NAME</label>
+                        <input type="text" name="user_fName" id="fName">
+                    </div>
+                    <div>
+                        <label for="lName">LAST NAME</label>
+                        <input type="text" name="user_lName" id="lName">
+                    </div>
                 </div>
 
-                <div>
-                    <label for="email">EMAIL</label>
-                    <input type="email" name="user_email" id="email">
-                    <label for="number">PHONE NUMBER</label>
-                    <input type="number" name="user_number" id="number">
+                <div class="group">
+                    <div>
+                        <label for="email">EMAIL</label>
+                        <input type="email" name="user_email" id="email">
+                    </div>
+                    <div>
+                        <label for="number">PHONE NUMBER</label>
+                        <input type="number" name="user_number" id="number">
+                    </div>
                 </div>
 
-                <div>
-                    <label for="password">PASSWORD</label>
-                    <input type="password" name="user_password" id="password">
-                    <label for="confirmPass">CONFIRM PASSWORD</label>
-                    <input type="password" name="user_confirmPass" id="confirmPass">
+                <div class="group">
+                    <div>
+                        <label for="password">PASSWORD</label>
+                        <input type="password" name="user_password" id="password" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\da-zA-Z]).{8,}$">
+                    </div>
+                    <div>
+                        <label for="confirmPass">CONFIRM PASSWORD</label>
+                        <input type="password" name="user_confirmPass" id="confirmPass" pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^\da-zA-Z]).{8,}$">
+                    </div>
                 </div>
 
-                <div>
+                <div class="button">
                     <button type="submit">Create Account</button>
                     <p>Already have an account? <a href="/">Log in</a></p>
                 </div>
